@@ -77,13 +77,17 @@ EXTENSIONS = [
      CWS + 'ojnegbccfjblipincgjednjnnkdaleni', None, AMO + 'salary-calculator/', 'salary-calculator/'),
 ]
 
-def ext_card(name, desc, cws, edge, amo, pp):
+ICONS = ['read-aloud', 'web-to-pdf', 'x-bulk-delete', 'video-downloader', 'youtube-toolkit', 'gphotos',
+         'note-pro', 'whatsapp-crm', 'salary']   # icons/<name>.png, same order as EXTENSIONS
+
+def ext_card(icon, name, desc, cws, edge, amo, pp):
     links = []
     if cws: links.append(f'<a href="{cws}">Chrome</a>')
     if edge: links.append(f'<a href="{edge}">Edge</a>')
     if amo: links.append(f'<a href="{amo}">Firefox</a>')
     if pp: links.append(f'<a class="pp" href="{POLICIES}{pp}">Privacy</a>')
-    return f'''  <article class="card"><h3>{name}</h3><p>{desc}</p><div class="links">{''.join(links)}</div></article>'''
+    return (f'''  <article class="card"><div class="head"><img src="icons/{icon}.png" alt="" width="48" height="48">'''
+            f'''<h3>{name}</h3></div><p>{desc}</p><div class="links">{''.join(links)}</div></article>''')
 
 CONTACT_BOXES = f'''<div class="contact">
     <div class="box"><b>Email</b><a href="mailto:{EMAIL}">{EMAIL}</a></div>
@@ -102,7 +106,7 @@ home = f'''<section class="hero">
   <h2>Extensions</h2>
   <p class="lead">Install them free from the official stores. Each one has its own privacy policy.</p>
   <div class="grid">
-{chr(10).join(ext_card(*e) for e in EXTENSIONS)}
+{chr(10).join(ext_card(i, *e) for i, e in zip(ICONS, EXTENSIONS))}
   </div>
 </section>
 
