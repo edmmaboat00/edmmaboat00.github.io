@@ -60,17 +60,19 @@ EXTENSIONS = [
     ('Text to Speech – Read Aloud', 'Reads web pages, PDFs and documents aloud with natural voices, highlighting each word as it goes.',
      CWS + 'poiepjokokekmjlkfgbifinocpjfeblf', EDGE + 'gcgpcnolgpikmnlinmhpkngiackeomid', AMO + 'text-to-speech-read-aloud/', 'text-to-speech-read-aloud/'),
     ('Web to PDF', 'Saves any web page as a clean PDF: remove parts, add headers and watermarks, or merge several tabs.',
-     CWS + 'dednnoebaiiepgbdmlfahcffecgdddcb', None, AMO + 'web-to-pdf/', None),
+     CWS + 'dednnoebaiiepgbdmlfahcffecgdddcb', EDGE + 'apiefpgneofffhhncejofebnngjngkin', AMO + 'web-to-pdf/',
+     'https://gist.github.com/edmmaboat00/6c148603a07f2c662687dd4a0404b3b7'),
     ('X / Twitter – Bulk Delete', 'Deletes old posts, replies, reposts and likes on X in bulk, with filters. Runs only in your browser.',
-     CWS + 'flfpfdoiklclbakjaljihaomgnfhijkg', None, AMO + 'xweep-bulk-delete/', None),
+     CWS + 'flfpfdoiklclbakjaljihaomgnfhijkg', EDGE + 'pbfghnjgblncefeckbfjpocjgicjlmdk', AMO + 'xweep-bulk-delete/',
+     'https://docs.google.com/document/d/1KlUEYNK7YTF87uyrzff1NbBpkX0GbJcis7rzHZfh6Zk/edit?usp=sharing'),
     ('Video Downloader', 'Finds the videos on the page you are watching and saves the ones you are allowed to download.',
      CWS + 'cmiahgoaknpnckaeahglickafgmdebbg', EDGE + 'ionhjkfmonmjgiifhmhafllmnfnkneaa', AMO + 'all-video-downloader/', 'video-downloader/'),
     ('YouTube Video Toolkit', 'Speed, quality, volume boost, loops and cinema mode for YouTube, plus video summaries and transcripts.',
-     None, None, AMO + 'youtube-video-toolkit/', 'youtube-video-toolkit/'),
+     CWS + 'mdlnidklmmcalkcppenoggigcijfdjaf', EDGE + 'lpjobihachoaollhnamlchjgfeecfmop', AMO + 'youtube-video-toolkit/', 'youtube-video-toolkit/'),
     ('Google Photos Bulk Delete', 'Cleans up Google Photos in bulk: photos, albums and trash. Everything runs privately in your browser.',
-     None, None, AMO + 'gphotos-delete-google-photos/', 'gphotos-sweeper/'),
+     None, EDGE + 'jfkebiifmlokmmnnonfkpikahcobnkfn', AMO + 'gphotos-delete-google-photos/', 'gphotos-sweeper/'),
     ('Note Pro', "A notepad in your browser's side panel. Notes stay on your own device: no account, no server.",
-     None, None, AMO + 'note-pro/', 'note-pro/'),
+     None, EDGE + 'emknjmcjphcglidfmobnbhlinjlchjbd', AMO + 'note-pro/', 'note-pro/'),
     ('WhatsApp CRM Pro', 'Turns WhatsApp Web into a simple sales CRM: leads, notes and follow-up reminders.',
      None, None, AMO + 'whatsapp-crm-pro/', 'whatsapp-crm-pro/'),
     ('Ghana Salary Calculator', 'Estimates Ghana net pay: overtime, SSNIT and pension, graduated PAYE and retro adjustments.',
@@ -85,7 +87,7 @@ def ext_card(icon, name, desc, cws, edge, amo, pp):
     if cws: links.append(f'<a href="{cws}">Chrome</a>')
     if edge: links.append(f'<a href="{edge}">Edge</a>')
     if amo: links.append(f'<a href="{amo}">Firefox</a>')
-    if pp: links.append(f'<a class="pp" href="{POLICIES}{pp}">Privacy</a>')
+    if pp: links.append(f'<a class="pp" href="{pp if pp.startswith("http") else POLICIES + pp}">Privacy</a>')
     return (f'''  <article class="card"><div class="head"><img src="icons/{icon}.png" alt="" width="48" height="48">'''
             f'''<h3>{name}</h3></div><p>{desc}</p><div class="links">{''.join(links)}</div></article>''')
 
