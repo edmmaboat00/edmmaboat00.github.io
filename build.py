@@ -62,6 +62,8 @@ EXTENSIONS = [
     ('Web to PDF', 'Saves any web page as a clean PDF: remove parts, add headers and watermarks, or merge several tabs.',
      CWS + 'dednnoebaiiepgbdmlfahcffecgdddcb', EDGE + 'apiefpgneofffhhncejofebnngjngkin', AMO + 'web-to-pdf/',
      'https://gist.github.com/edmmaboat00/6c148603a07f2c662687dd4a0404b3b7'),
+    ('PDF Editor Studio', 'A full PDF editor in your browser: edit text, annotate, sign, merge, split and convert to Word. Nothing is uploaded.',
+     CWS + 'gidppmhpnolhinjenimkjmflnjlapmjj', None, None, 'pdf-studio/'),
     ('X / Twitter – Bulk Delete', 'Deletes old posts, replies, reposts and likes on X in bulk, with filters. Runs only in your browser.',
      CWS + 'flfpfdoiklclbakjaljihaomgnfhijkg', EDGE + 'pbfghnjgblncefeckbfjpocjgicjlmdk', AMO + 'xweep-bulk-delete/',
      'https://docs.google.com/document/d/1KlUEYNK7YTF87uyrzff1NbBpkX0GbJcis7rzHZfh6Zk/edit?usp=sharing'),
@@ -79,7 +81,7 @@ EXTENSIONS = [
      CWS + 'ojnegbccfjblipincgjednjnnkdaleni', None, AMO + 'salary-calculator/', 'salary-calculator/'),
 ]
 
-ICONS = ['read-aloud', 'web-to-pdf', 'x-bulk-delete', 'video-downloader', 'youtube-toolkit', 'gphotos',
+ICONS = ['read-aloud', 'web-to-pdf', 'pdf-editor-studio', 'x-bulk-delete', 'video-downloader', 'youtube-toolkit', 'gphotos',
          'note-pro', 'whatsapp-crm', 'salary']   # icons/<name>.png, same order as EXTENSIONS
 
 def ext_card(icon, name, desc, cws, edge, amo, pp):
@@ -101,7 +103,7 @@ home = f'''<section class="hero">
   <h1>Free browser extensions for Chrome, Edge and Firefox</h1>
   <p>I'm {NAME}, an independent software developer in New Abirem, Ghana. I build and maintain
   browser extensions that are free to use, with no ads and no tracking.</p>
-  <ul class="facts"><li>9 published extensions</li><li>Chrome Web Store · Edge Add-ons · Firefox Add-ons</li><li>Free, no account needed</li></ul>
+  <ul class="facts"><li>10 published extensions</li><li>Chrome Web Store · Edge Add-ons · Firefox Add-ons</li><li>Free, no account needed</li></ul>
 </section>
 
 <section id="extensions">
