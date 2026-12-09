@@ -63,7 +63,7 @@ EXTENSIONS = [
      CWS + 'dednnoebaiiepgbdmlfahcffecgdddcb', EDGE + 'apiefpgneofffhhncejofebnngjngkin', AMO + 'web-to-pdf/',
      'https://gist.github.com/edmmaboat00/6c148603a07f2c662687dd4a0404b3b7'),
     ('PDF Editor Studio', 'A full PDF editor in your browser: edit text, annotate, sign, merge, split and convert to Word. Nothing is uploaded.',
-     CWS + 'gidppmhpnolhinjenimkjmflnjlapmjj', None, None, 'pdf-studio/'),
+     CWS + 'gidppmhpnolhinjenimkjmflnjlapmjj', EDGE + 'kombggnjpejokcpkfljdapifpjappfkk', AMO + 'pdf-editor-studio/', 'pdf-studio/'),
     ('X / Twitter – Bulk Delete', 'Deletes old posts, replies, reposts and likes on X in bulk, with filters. Runs only in your browser.',
      CWS + 'flfpfdoiklclbakjaljihaomgnfhijkg', EDGE + 'pbfghnjgblncefeckbfjpocjgicjlmdk', AMO + 'xweep-bulk-delete/',
      'https://docs.google.com/document/d/1KlUEYNK7YTF87uyrzff1NbBpkX0GbJcis7rzHZfh6Zk/edit?usp=sharing'),
@@ -78,7 +78,7 @@ EXTENSIONS = [
     ('WhatsApp CRM Pro', 'Turns WhatsApp Web into a simple sales CRM: leads, notes and follow-up reminders.',
      None, None, AMO + 'whatsapp-crm-pro/', 'whatsapp-crm-pro/'),
     ('Ghana Salary Calculator', 'Estimates Ghana net pay: overtime, SSNIT and pension, graduated PAYE and retro adjustments.',
-     CWS + 'ojnegbccfjblipincgjednjnnkdaleni', None, AMO + 'salary-calculator/', 'salary-calculator/'),
+     None, EDGE + 'aghnccfhjlcphpnkcckimpfhbjloddid', AMO + 'salary-calculator/', 'salary-calculator/'),   # Chrome item is an unpublished draft
 ]
 
 ICONS = ['read-aloud', 'web-to-pdf', 'pdf-editor-studio', 'x-bulk-delete', 'video-downloader', 'youtube-toolkit', 'gphotos',
