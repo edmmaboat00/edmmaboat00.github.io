@@ -79,10 +79,14 @@ EXTENSIONS = [
      None, None, AMO + 'whatsapp-crm-pro/', 'whatsapp-crm-pro/'),
     ('Ghana Salary Calculator', 'Estimates Ghana net pay: overtime, SSNIT and pension, graduated PAYE and retro adjustments.',
      None, EDGE + 'aghnccfhjlcphpnkcckimpfhbjloddid', AMO + 'salary-calculator/', 'salary-calculator/'),   # Chrome item is an unpublished draft
+    ('Photo Editor Pro', 'Edit photos right in your browser: crop, adjust, filters, text, object selection and background removal. Images never leave your device.',
+     None, EDGE + 'bpepjilbeaioboifhhnpfimmdkkikgli', AMO + 'photo-editor-pro-local/', 'photo-editor-pro/'),
+    ('CaptureFlow: Screen Recorder & Video Editor', 'Records your screen, tab or camera and edits the video in your browser: trim, captions, sound clean-up and MP4 or MP3 export.',
+     None, None, AMO + 'captureflow-screen-recorder/', 'captureflow/'),
 ]
 
 ICONS = ['read-aloud', 'web-to-pdf', 'pdf-editor-studio', 'x-bulk-delete', 'video-downloader', 'youtube-toolkit', 'gphotos',
-         'note-pro', 'whatsapp-crm', 'salary']   # icons/<name>.png, same order as EXTENSIONS
+         'note-pro', 'whatsapp-crm', 'salary', 'photo-editor-pro', 'captureflow']   # icons/<name>.png, same order as EXTENSIONS
 
 def ext_card(icon, name, desc, cws, edge, amo, pp):
     links = []
@@ -103,7 +107,7 @@ home = f'''<section class="hero">
   <h1>Free browser extensions for Chrome, Edge and Firefox</h1>
   <p>I'm {NAME}, an independent software developer in New Abirem, Ghana. I build and maintain
   browser extensions that are free to use, with no ads and no tracking.</p>
-  <ul class="facts"><li>10 published extensions</li><li>Chrome Web Store · Edge Add-ons · Firefox Add-ons</li><li>Free, no account needed</li></ul>
+  <ul class="facts"><li>12 published extensions</li><li>Chrome Web Store · Edge Add-ons · Firefox Add-ons</li><li>Free, no account needed</li></ul>
 </section>
 
 <section id="extensions">
