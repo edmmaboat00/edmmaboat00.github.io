@@ -6,8 +6,8 @@ NAME = 'Emmanuel Boateng'
 EMAIL = 'emmaboat45@gmail.com'
 PHONE, PHONE_TEL = '+233 24 947 6705', '+233249476705'
 ADDRESS = 'Market Street, New Abirem, Eastern Region, Ghana'
-SUPPORT = 'https://edmmaboat00.github.io/support/'
-POLICIES = 'https://edmmaboat00.github.io/policies/'
+SUPPORT = 'https://eboatapps.com/support/'
+POLICIES = 'https://eboatapps.com/policies/'
 UPDATED = '3 December 2026'
 
 NAV = [('index.html', 'Extensions'), ('index.html#support', 'Pricing'), ('contact.html', 'Contact'),
