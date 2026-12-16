@@ -85,7 +85,7 @@ EXTENSIONS = [
      None, EDGE + 'jclppojaamhnlebinabfbfnkjapnjmfl', AMO + 'captureflow-screen-recorder/', 'captureflow/'),
 ]
 
-ICONS = ['read-aloud', 'web-to-pdf', 'pdf-editor-studio', 'x-bulk-delete', 'video-downloader', 'youtube-toolkit', 'gphotos',
+ICONS = ['read-aloud', 'web-to-pdf-v2', 'pdf-editor-studio', 'x-bulk-delete', 'video-downloader', 'youtube-toolkit', 'gphotos',
          'note-pro', 'whatsapp-crm', 'salary', 'photo-editor-pro', 'captureflow']   # icons/<name>.png, same order as EXTENSIONS
 
 def ext_card(icon, name, desc, cws, edge, amo, pp):
