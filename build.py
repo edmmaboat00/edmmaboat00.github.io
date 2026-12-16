@@ -82,7 +82,7 @@ EXTENSIONS = [
     ('Photo Editor Pro', 'Edit photos right in your browser: crop, adjust, filters, text, object selection and background removal. Images never leave your device.',
      None, EDGE + 'bpepjilbeaioboifhhnpfimmdkkikgli', AMO + 'photo-editor-pro-local/', 'photo-editor-pro/'),
     ('CaptureFlow: Screen Recorder & Video Editor', 'Records your screen, tab or camera and edits the video in your browser: trim, captions, sound clean-up and MP4 or MP3 export.',
-     None, None, AMO + 'captureflow-screen-recorder/', 'captureflow/'),
+     None, EDGE + 'jclppojaamhnlebinabfbfnkjapnjmfl', AMO + 'captureflow-screen-recorder/', 'captureflow/'),
 ]
 
 ICONS = ['read-aloud', 'web-to-pdf', 'pdf-editor-studio', 'x-bulk-delete', 'video-downloader', 'youtube-toolkit', 'gphotos',
