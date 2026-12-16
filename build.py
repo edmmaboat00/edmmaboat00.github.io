@@ -76,7 +76,7 @@ EXTENSIONS = [
     ('Note Pro', "A notepad in your browser's side panel. Notes stay on your own device: no account, no server.",
      None, EDGE + 'emknjmcjphcglidfmobnbhlinjlchjbd', AMO + 'note-pro/', 'note-pro/'),
     ('WhatsApp CRM Pro', 'Turns WhatsApp Web into a simple sales CRM: leads, notes and follow-up reminders.',
-     None, None, AMO + 'whatsapp-crm-pro/', 'whatsapp-crm-pro/'),
+     None, EDGE + 'ojldoiohljjlmmigdobpgmfmnghbadab', AMO + 'whatsapp-crm-pro/', 'whatsapp-crm-pro/'),
     ('Ghana Salary Calculator', 'Estimates Ghana net pay: overtime, SSNIT and pension, graduated PAYE and retro adjustments.',
      None, EDGE + 'aghnccfhjlcphpnkcckimpfhbjloddid', AMO + 'salary-calculator/', 'salary-calculator/'),   # Chrome item is an unpublished draft
     ('Photo Editor Pro', 'Edit photos right in your browser: crop, adjust, filters, text, object selection and background removal. Images never leave your device.',
